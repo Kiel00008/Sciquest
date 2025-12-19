@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sciquest - Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Sciquest Quiz</h1>
+        <p id="grade-display">Grade: Loading...</p>
+    </header>
+    <main>
+        <div id="difficulty-selection" class="difficulty-selection">
+            <h2>Select Difficulty</h2>
+            <button id="easy-btn" class="difficulty-btn">Easy (10 questions)</button>
+            <button id="medium-btn" class="difficulty-btn">Medium (20 questions)</button>
+            <button id="hard-btn" class="difficulty-btn">Hard (30 questions)</button>
+        </div>
+        <div id="quiz-container" class="quiz-container" style="display: none;">
+            <div id="question-container">
+                <h3 id="question-text">Question</h3>
+                <div id="options" class="options">
+                    <!-- Options will be populated by JS -->
+                </div>
+            </div>
+            <div id="progress">Question 1 of X</div>
+            <button id="next-btn" class="next-btn" style="display: none;">Next</button>
+        </div>
+        <div id="results" class="results" style="display: none;">
+            <h2>Quiz Complete!</h2>
+            <p id="score-display">Your score: </p>
+            <div id="wrong-answers" class="wrong-answers" style="display: none;">
+                <h3>Review Wrong Answers:</h3>
+                <div id="wrong-list"></div>
+            </div>
+            <button id="restart-btn" class="restart-btn">Restart Quiz</button>
+            <button id="home-btn" class="home-btn">Back to Home</button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Sciquest. Made for learning!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
